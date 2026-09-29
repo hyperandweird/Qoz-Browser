@@ -7,4 +7,4 @@ Thank you for choosing Qoz Browser! Please follow these steps to download and us
 - Run the qoz.exe program.
 
 ## License
-Qoz Browser is protected under the MIT License.
+Qoz Browser is protected under the GPLv3 License.
